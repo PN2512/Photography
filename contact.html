@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact page</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navbar ===== -->
+  <header class="header">
+    <div class="navbar">
+      <div class="logo">
+        <i class="bi bi-camera"></i>
+        <h1>NIF</h1>
+      </div>
+
+      <!-- Hamburger Icon (only visible on mobile) -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="hamburger"><i class="bi bi-list"></i></label>
+
+      <nav class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Main ===== -->
+  <main class="main">
+
+    <!-- Page Title -->
+    <section class="page-title">
+      <div class="heading">
+        <h1>Contact</h1>
+        <p>To contact me, simply fill out the form below with your details or email me directly. You can also reach me by phone during business hours for any quick questions or booking inquiries.</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+      <div class="contact-container">
+
+        <!-- Info boxes -->
+        <div class="info-wrap">
+          <div class="info-row">
+            <div class="info-item">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <h3>Location</h3>
+                <p>Deulgoanraja, Buldhana,<br>Maharastra pincode-443204</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="bi bi-telephone"></i>
+              <div>
+                <h3>Call</h3>
+                <p>+91 2132654891</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <h3>Email</h3>
+                <p>natureinframe25@gmail.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" action="mailto:natureinframe25@gmail.com" method="get" enctype="text/plain">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input id="name" name="Name" type="text" placeholder="Your Name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input id="email" name="Email" type="email" placeholder="Your Email" required>
+            </div>
+
+            <div class="form-group full">
+              <label for="subject">Subject</label>
+              <input id="subject" name="Subject" type="text" placeholder="Subject" required>
+            </div>
+
+            <div class="form-group full">
+              <label for="message">Message</label>
+              <textarea id="message" name="Message" rows="6" placeholder="Message" required></textarea>
+            </div>
+
+            <div class="form-group full center">
+              <button type="submit" class="btn-primary">Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>© <strong>NIF</strong> All Rights Reserved</p>
+    <div class="social-links">
+      <a href="#"><i class="bi bi-twitter-x"></i></a>
+      <a href="#"><i class="bi bi-facebook"></i></a>
+      <a href="#"><i class="bi bi-instagram"></i></a>
+      <a href="#"><i class="bi bi-linkedin"></i></a>
+    </div>
+    <p>Designed by Pravin Nagre</p>
+  </footer>
+
+</body>
+</html>
